@@ -1,0 +1,2 @@
+# iperf3_Linux
+基于iperf3使用deepseek生成适用于Linux系统的全面内网检查脚本
