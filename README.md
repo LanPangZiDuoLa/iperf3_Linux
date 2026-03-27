@@ -72,7 +72,7 @@ scp network_test.sh 用户名@客户端IP:~
 
 脚本已放在网上，可以在客户端执行：
 
-wget -O network_test.sh https://share.fnnas.net/s/1f89dbd8436d43c086
+wget -O network_test.sh https://raw.githubusercontent.com/LanPangZiDuoLa/iperf3_Linux/refs/heads/main/network_test.sh
 
 ⚙️ 第三步：在客户端准备脚本
 
